@@ -6,7 +6,6 @@ A client-side mod for Wurm Unlimited that lets you repeat your last action with 
 - Discovers when an item is consumed, then searches your inventory for an item of the same type as the consumed item and activates it for the next use.
 - Has an ignore list.
 - Easy cut down + chop up after the first time.
-- Memory is based on current held tool, switch tools to clear your cache.
 - Works on any server (including offline/singleplayer).
 - Lightweight and easy to use.
 
