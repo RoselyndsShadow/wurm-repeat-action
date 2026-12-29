@@ -26,4 +26,4 @@ You can bind it to a key by writing in the console, autorun.txt, or keybindings.
 
 bind R "repeataction"
 
-Note: I got the inspiration from Sklotopolis and wanted a single player version. You should really check out the cluster and its mods since they're absolutely awesome. <3
+Note: I got the inspiration from Sklotopolis and wanted a single player version since I simply couldn't play without it. You should really check out the cluster and its mods since they're absolutely awesome. <3
