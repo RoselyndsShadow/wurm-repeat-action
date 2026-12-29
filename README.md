@@ -1,8 +1,6 @@
 # wurm-repeat-action
 A client-side mod for Wurm Unlimited that lets you repeat your last action with one command.
 
-Note: I got the inspiration from Sklotopolis but wanted a single player version. You should really check out the cluster and its mods since they're totally awesome.
-
 ## Features
 - Lets you assign a key to repeat your last performed action.
 - Discovers when an item is consumed, then searches your inventory for an item of the same type as the consumed item and activates it for the next use.
@@ -27,3 +25,5 @@ Note: I got the inspiration from Sklotopolis but wanted a single player version.
 You can bind it to a key by writing in the console, autorun.txt, or keybindings.txt:
 
 bind R "repeataction"
+
+Note: I got the inspiration from Sklotopolis but wanted a single player version. You should really check out the cluster and its mods since they're totally awesome.
