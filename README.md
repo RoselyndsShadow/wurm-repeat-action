@@ -1,5 +1,6 @@
 # wurm-repeat-action
 A client-side mod for Wurm Unlimited that lets you repeat your last action with one command.
+Note: I got the inspiration from Sklotopolis but wanted a single player version. You should really check out the cluster and its mods since they're totally awesome.
 
 ## Features
 - Lets you assign a key to repeat your last performed action.
